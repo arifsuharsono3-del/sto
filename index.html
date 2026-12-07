@@ -1,0 +1,328 @@
+<!-- THUMBNAIL POSTINGAN BLOGGER (tersembunyi). Ganti URL gambar sesuai keinginan -->
+<div style="display:none"><img src="https://placehold.co/600x400/0f2a52/ffffff?text=Request+Order+Sparepart" alt="Request Order Sparepart" width="600" height="400"></div>
+<style>
+html,body{overflow:hidden!important}
+:root{--navy:#0f2a52;--g:#2bb37f;--r:#e0495a;--tx:#1d2b45;--mu:#7a869a;--bd:#e3ebf6}
+*{box-sizing:border-box;margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+#app{position:fixed;inset:0;z-index:999999;background:#fff;color:var(--tx);font-size:14px;overflow:hidden}
+#app:before,#app:after{content:"";position:absolute;border-radius:50%;filter:blur(30px);pointer-events:none}
+#app:before{width:420px;height:420px;background:#5b78a8;opacity:.28;right:-120px;top:-150px}
+#app:after{width:380px;height:380px;background:var(--g);opacity:.25;left:-140px;bottom:-160px}
+.glass{background:rgba(255,255,255,.8);backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);border:1px solid var(--bd);border-radius:14px;box-shadow:0 6px 24px rgba(15,42,82,.07)}
+.pad{padding:16px;margin-bottom:14px}.mu{color:var(--mu)}.err{color:var(--r)}
+.side{position:fixed;left:0;top:0;bottom:0;width:200px;z-index:5;background:var(--navy);border-radius:0;display:flex;flex-direction:column;padding:14px 10px;gap:4px;overflow:auto}
+.side .logo{color:#fff;font-weight:700;padding:6px 10px 16px}
+.side a{display:flex;gap:10px;align-items:center;color:#aebbd3;padding:10px;border-radius:10px;cursor:pointer;white-space:nowrap}
+.side a.on,.side a:hover{background:rgba(255,255,255,.14);color:#fff}
+.main{position:absolute;left:200px;right:0;top:0;bottom:0;overflow:auto;padding:20px 24px;z-index:2}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;font-size:16px}
+.plus{width:34px;height:34px;border-radius:50%;border:2px solid var(--r);background:#fff;color:var(--r);font-size:20px;cursor:pointer}
+input,select,textarea{padding:9px 11px;border:1px solid var(--bd);border-radius:9px;background:#fff;color:var(--tx);font-size:14px;max-width:100%}
+.btn{padding:9px 16px;border:0;border-radius:9px;background:var(--g);color:#fff;font-weight:600;cursor:pointer}.btn.s{background:#eef3fa;color:var(--tx)}.btn.d{background:var(--r)}
+.bar,.row,.grid{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:10px}.grid>div{flex:1 1 200px}.grid small{display:block;color:var(--mu)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(120px,1fr));gap:12px;margin-bottom:14px}.cards b{font-size:26px;display:block}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse}th,td{text-align:left;padding:9px 8px;border-bottom:1px solid var(--bd);white-space:nowrap}th{color:var(--mu);font-weight:600}tr.k{cursor:pointer}tr.k:hover{background:#f4f8fd}
+.bg{padding:3px 10px;border-radius:20px;font-size:12px;font-weight:600}.b0{background:#eceff4}.b1{background:#e0ecff;color:#2457b5}.b2{background:#fff0d1;color:#a86a00}.b3{background:#efe3ff;color:#6a3bb5}.b4{background:#d9f5e8;color:#16845a}
+.stp{display:flex;margin:10px 0 18px}.st{flex:1;text-align:center;position:relative;font-size:12px}
+.st:before{content:"";position:absolute;top:42px;left:-50%;width:100%;height:6px;background:#e3ecf8}.st:first-child:before{display:none}
+.st.done:before,.st.cur:before{background:var(--g)}
+.dt{height:22px;font-weight:700;color:var(--mu)}.st.done .dt,.st.cur .dt{color:var(--g)}
+.dot{position:relative;z-index:1;width:34px;height:34px;margin:6px auto 8px;border-radius:50%;background:#e8f0fb;border:2px solid #e8f0fb;color:#fff;display:flex;align-items:center;justify-content:center}
+.st.done .dot{background:#fff;border-color:var(--g);color:var(--g)}.st.cur .dot{background:var(--g);border-color:var(--g)}.st small{display:block;color:var(--mu)}
+.fl{border-left:3px solid var(--g);padding:4px 10px;margin:6px 0}.fl.w{border-color:var(--r)}
+.mod{position:fixed;inset:0;background:rgba(15,42,82,.4);z-index:20;display:flex;align-items:center;justify-content:center;padding:14px}.mod .box{background:#fff;padding:18px;width:420px;max-height:90vh;overflow:auto}
+.mod label{display:block;margin:8px 0 3px;color:var(--mu)}.mod input,.mod select{width:100%}
+.lg{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;padding:14px;z-index:3}.lg .glass{width:380px;padding:26px}.lg input{width:100%;margin:6px 0}
+.tabs{display:flex;gap:6px;margin:12px 0}.tabs button{flex:1}
+.ban{background:#fff7e0;border:1px solid #f3d98a;border-radius:10px;padding:8px 12px;margin-bottom:12px;font-size:12px}
+.toast{position:fixed;bottom:84px;left:50%;transform:translateX(-50%);background:var(--navy);color:#fff;padding:10px 18px;border-radius:10px;z-index:30}
+@media(max-width:767px){
+.side{top:auto;left:10px;right:10px;bottom:10px;width:auto;height:64px;flex-direction:row;border-radius:18px;padding:6px;gap:2px;background:rgba(15,42,82,.88);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px)}
+.side .logo{display:none}.side a{flex-direction:column;gap:1px;font-size:10px;padding:6px 10px;min-width:62px;justify-content:center}
+.main{left:0;padding:14px 12px 96px}.st{font-size:10px}.dot{width:28px;height:28px}.st:before{top:39px}}
+</style>
+<div id="app"></div>
+<script type="module">
+// KONFIGURASI APLIKASI
+// UBAH IS_PREVIEW KE false JIKA AKAN DI-DEPLOY KE BLOGGER
+const IS_PREVIEW = false; // Set default true untuk Canvas
+const GAS_URL = "https://script.google.com/macros/s/AKfycbx8HLJP6ZCZJdqEuiH8wz9VxE0sqFrbCocX7rO02hZao6c3aFWSP-srjQSDeX78qYJw/exec";
+
+// PWA: manifest (Data URI) disisipkan ke <head> karena Blogger hanya menerima isi postingan
+try{
+  const l=document.createElement('link');l.rel='manifest';
+  l.href='data:application/manifest+json,%7B%22name%22%3A%22Request%20Order%20Sparepart%22%2C%22short_name%22%3A%22ReqSparepart%22%2C%22start_url%22%3A%22.%22%2C%22display%22%3A%22standalone%22%2C%22background_color%22%3A%22%23ffffff%22%2C%22theme_color%22%3A%22%230f2a52%22%7D';
+  document.head.appendChild(l);
+  const m=document.createElement('meta');m.name='theme-color';m.content='#0f2a52';document.head.appendChild(m);
+}catch(e){}
+
+const $=s=>document.querySelector(s);
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const sha=async t=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(t)))].map(b=>b.toString(16).padStart(2,'0')).join('');
+const STAT=['Draft','Diproses','Picking','Dikirim','Done'];
+const DESC={Draft:'Request dibuat',Diproses:'Verifikasi',Picking:'Picking gudang',Dikirim:'STO/OD & Resi',Done:'GR diterima'};
+const MON=['Jan','Feb','Mar','Apr','Mei','Jun','Jul','Agu','Sep','Okt','Nov','Des'];
+const today=()=>new Date().toISOString().slice(0,10);
+const fd=d=>d?(+d.slice(8,10))+' '+MON[+d.slice(5,7)-1]:'';
+const days=(a,b)=>Math.max(0,Math.round((new Date(b)-new Date(a))/864e5));
+const toast=m=>{const t=document.createElement('div');t.className='toast';t.textContent=m;$('#app').appendChild(t);setTimeout(()=>t.remove(),2200)};
+
+// ===== Lapisan data: memori (preview) atau Firestore (produksi) =====
+let TOK='';const MEM={users:{},sites:{},spareparts:{},requests:{},counters:{}};
+async function seed(){
+  MEM.sites={F36L:{store:'F36L - CHATIME LW GRAND WISATA 2',alamat:'Jl. Esplanade Avenue, Lambangjaya, Tambun Selatan, Bekasi'},F329:{store:'F329 - CHATIME PONDOK INDAH MALL 1',alamat:'Jl. Metro Pondok Indah Blok IIIB, Jakarta Selatan'}};
+  MEM.spareparts={W000287:{artikel:'W000287',nama:'PANEL BUTTON COFFEE',supplyingSite:'WH FBI GA & ATK'},'10512826':{artikel:'10512826',nama:'ABRASION PAD B LOKAL',supplyingSite:'WH FBI GA & ATK'}};
+  const h=await sha('edudigital');
+  MEM.users={admin:{username:'admin',nama:'Administrator',role:'admin',storeIds:[],aktif:true,passHash:h},peserta:{username:'peserta',nama:'Peserta Demo',role:'user',storeIds:['F36L'],aktif:true,passHash:h},verif1:{username:'verif1',nama:'Verifikator Demo',role:'verifikator',storeIds:[],aktif:true,passHash:h}};
+  MEM.counters={sto:{n:994}};
+  MEM.requests={
+    'STO-0989':{idSto:'STO-0989',idTiket:'TR-5730',tgl:'2026-03-17',site:'F36L',store:MEM.sites.F36L.store,alamat:MEM.sites.F36L.alamat,supplyingSite:'WH FBI GA & ATK',picking:'KAMIS',status:'Picking',verifikator:'Verifikator Demo',createdBy:'peserta',noSTO:'8200027652',noOD:'',noGR:'',resi:'',items:[{artikel:'W000287',sparepart:'PANEL BUTTON COFFEE',qty:1}],logs:[{status:'Draft',chg:true,by:'Peserta Demo',at:'2026-03-17'},{status:'Diproses',chg:true,by:'Verifikator Demo',at:'2026-03-18'},{status:'Picking',chg:true,catatan:'Stok menunggu konfirmasi gudang',tipe:'peringatan',by:'Verifikator Demo',at:'2026-03-20'}]},
+    'STO-0994':{idSto:'STO-0994',idTiket:'TR-5847',tgl:'2026-03-17',site:'F329',store:MEM.sites.F329.store,alamat:MEM.sites.F329.alamat,supplyingSite:'WH FBI GA & ATK',picking:'JUMAT',status:'Done',verifikator:'Verifikator Demo',createdBy:'peserta',noSTO:'8200027652',noOD:'9614112052',noGR:'5054137241',resi:'',items:[{artikel:'10512826',sparepart:'ABRASION PAD B LOKAL',qty:1}],logs:[{status:'Draft',chg:true,by:'Peserta Demo',at:'2026-03-17'},{status:'Done',chg:true,catatan:'Barang diterima store',tipe:'info',by:'Verifikator Demo',at:'2026-03-24'}]}};
+}
+async function gas(action,p={}){
+  const r=await fetch(GAS_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({action,token:TOK,...p})});
+  const j=await r.json().catch(()=>({ok:false,error:'Respons server tidak valid'}));
+  if(!j.ok){if(j.error==='SESSION'){TOK='';S.u=null;renderLogin();throw Error('Sesi berakhir, silakan login kembali')}throw Error(j.error||'Gagal menghubungi server')}
+  return j.data;
+}
+const DB={
+  async init(){
+    if(IS_PREVIEW){await seed();return}
+    if(!GAS_URL||GAS_URL.indexOf('URL_DEPLOY')>=0)throw Error('GAS_URL belum diisi');
+  },
+  async login(u,h,mode){
+    if(IS_PREVIEW){const x=MEM.users[u];if(!x||x.aktif===false||x.passHash!==h||(mode==='admin')!==(x.role==='admin'))throw Error('Username atau password salah');const{passHash,...c}=x;return{...c,username:u}}
+    const d=await gas('login',{username:u,passHash:h,mode});TOK=d.token;return d.user;
+  },
+  logout(){TOK=''},
+  async list(c){if(IS_PREVIEW)return Object.entries(MEM[c]).map(([id,v])=>({id,...v}));return gas('list',{col:c})},
+  async get(c,id){if(IS_PREVIEW)return MEM[c][id]?{id,...MEM[c][id]}:null;return gas('get',{col:c,id})},
+  async set(c,id,v){if(IS_PREVIEW){MEM[c][id]={...(MEM[c][id]||{}),...v};return}await gas('set',{col:c,id,data:v})},
+  async bulk(c,rows){if(IS_PREVIEW){rows.forEach(([id,v])=>{MEM[c][id]={...(MEM[c][id]||{}),...v}});return}await gas('bulk',{col:c,rows})},
+  async del(c,id){if(IS_PREVIEW){delete MEM[c][id];return}await gas('del',{col:c,id})},
+  async nextSto(){if(IS_PREVIEW)return 'STO-'+String(++MEM.counters.sto.n).padStart(4,'0');return gas('nextSto')},
+  async changePw(o,n){
+    if(IS_PREVIEW){const u=MEM.users[S.u.username];if(!u||u.passHash!==o)throw Error('Password lama salah');u.passHash=n;return}
+    await gas('changePw',{oldHash:o,newHash:n});
+  }
+};
+
+// ===== State & Navigasi =====
+const S={u:null,view:'',sel:'',all:[],mode:'admin'};
+const NAV={
+  admin:[['dash','📊','Dashboard'],['req','📦','Request Order'],['tl','⏱','Timeline'],['hist','🔍','Riwayat'],['part','🔧','Sparepart'],['site','🏬','Site/Store'],['usr','👥','User'],['imp','⇅','Import/Export']],
+  user:[['new','➕','Buat Request'],['mine','📦','Request Saya'],['hist','🔍','Riwayat'],['tl','⏱','Tracking'],['prof','👤','Profil']],
+  verifikator:[['req','📦','Request Order'],['tl','⏱','Timeline'],['hist','🔍','Riwayat'],['prof','👤','Profil']]};
+const canEdit=()=>S.u.role!=='user';
+const empty=t=>`<div class="glass pad mu" style="text-align:center">${t||'Belum ada data'}</div>`;
+const badge=s=>`<span class="bg b${Math.max(0,STAT.indexOf(s))}">${esc(s)}</span>`;
+async function myReqs(){const l=await DB.list('requests');return(S.u.role==='user'?l.filter(r=>r.createdBy===S.u.username):l).sort((a,b)=>(b.tgl||'').localeCompare(a.tgl||'')||b.id.localeCompare(a.id))}
+
+function renderLogin(){
+  const m=S.mode;
+  $('#app').innerHTML=`<div class="lg"><div class="glass"><h2>📦 Request Order Sparepart</h2><p class="mu">Silakan masuk untuk melanjutkan</p>
+  <div class="tabs"><button class="btn ${m==='admin'?'':'s'}" onclick="A.mode('admin')">Admin</button><button class="btn ${m==='user'?'':'s'}" onclick="A.mode('user')">User</button></div>
+  <input id="li" placeholder="Username" autocomplete="username"><input id="lp" type="password" placeholder="Password" autocomplete="current-password" onkeydown="if(event.key==='Enter')A.login()">
+  <p id="le" class="err" style="min-height:20px"></p><button id="lb" class="btn" style="width:100%" onclick="A.login()">Masuk</button>
+  ${IS_PREVIEW?`<div class="ban" style="margin-top:14px"><b>Mode Preview</b> (data di memori)<br>Admin: admin / edudigital<br>Peserta: peserta / edudigital · Verifikator: verif1 / edudigital</div>`:''}</div></div>`;
+}
+function shell(){
+  const nav=NAV[S.u.role];
+  $('#app').innerHTML=`<aside class="side glass"><div class="logo">📦 Sparepart Req</div>${nav.map(n=>`<a data-v="${n[0]}" onclick="go('${n[0]}')">${n[1]}<span>${n[2]}</span></a>`).join('')}<a onclick="A.out()">🚪<span>Keluar</span></a></aside>
+  <main class="main">${IS_PREVIEW?'<div class="ban"><b>Mode Preview:</b> data hanya di memori dan hilang saat halaman dimuat ulang.</div>':''}
+  <div class="top"><span id="bc"></span><span class="bar" style="align-items:center"><small class="mu">${esc(S.u.nama)} · ${S.u.role}</small><button class="plus" title="Buat Request" onclick="go('new')">+</button></span></div><div id="v"></div></main>`;
+  go(nav[0][0]);
+}
+window.go=async v=>{
+  S.view=v;document.querySelectorAll('.side a').forEach(a=>a.classList.toggle('on',a.dataset.v===v));
+  const n=NAV[S.u.role].find(x=>x[0]===v);$('#bc').innerHTML=`Request Order / <b>${n?n[2]:'Buat Request'}</b>`;
+  $('#v').innerHTML='<p class="mu">Memuat…</p>';
+  try{$('#v').innerHTML=await V[v]()}catch(e){$('#v').innerHTML=`<div class="glass pad err">Gagal memuat data: ${esc(e.message)}</div>`}
+};
+
+// ===== Tampilan =====
+const lbl=r=>[r.idTiket,r.store].filter(Boolean).join(' - ')||r.id;
+const tbl=l=>!l.length?'<p class="mu">Belum ada data</p>':`<div class="tw"><table><tr><th>Request (ID Tiket - Store)</th><th>Item</th><th>Tanggal</th><th>Status</th></tr>${l.map(r=>`<tr class="k" onclick="A.open('${esc(r.id)}')"><td><b>${esc(lbl(r))}</b></td><td>${(r.items||[]).length}</td><td>${fd(r.tgl)}</td><td>${badge(r.status)}</td></tr>`).join('')}</table></div>`;
+const V={
+  async dash(){
+    const l=await myReqs();
+    return `<div class="cards">${STAT.map(s=>`<div class="glass pad"><span class="mu">${s}</span><b>${l.filter(r=>r.status===s).length}</b></div>`).join('')}</div><div class="glass pad"><h3 style="margin-bottom:8px">Request Terbaru</h3>${tbl(l.slice(0,6))}</div>`;
+  },
+  async req(){
+    S.all=await myReqs();
+    return `<div class="glass pad"><div class="bar"><input id="q" placeholder="Cari ID / Tiket / Store / Sparepart" oninput="A.f()" style="flex:1"><select id="fs" onchange="A.f()"><option value="">Semua status</option>${STAT.map(s=>`<option>${s}</option>`).join('')}</select></div><div id="tb">${tbl(S.all)}</div></div>`;
+  },
+  async tl(){
+    const l=await myReqs();S.all=l;if(!l.length)return empty('Belum ada request');
+    if(!l.find(r=>r.id===S.sel))S.sel=l[0].id;
+    return `<div class="glass pad"><select id="sl" onchange="A.pick(this.value)" style="width:100%">${l.map(r=>`<option value="${esc(r.id)}" ${r.id===S.sel?'selected':''}>${esc(lbl(r))} · ${esc(r.status)}</option>`).join('')}</select></div><div id="td">${detail(l.find(r=>r.id===S.sel))}</div>`;
+  },
+  async new(){
+    const sites=await DB.list('sites'),parts=await DB.list('spareparts');S.parts=parts;
+    const my=S.u.storeIds&&S.u.storeIds.length?sites.filter(x=>S.u.storeIds.includes(x.id)):sites;
+    if(!my.length||!parts.length)return empty('Data Site/Store atau Sparepart belum tersedia. Hubungi admin.');
+    return `<div class="glass pad"><label class="mu">Store</label><div class="row"><select id="nS" style="width:100%">${my.map(x=>`<option value="${esc(x.id)}">${esc(x.store)}</option>`).join('')}</select></div>
+    <label class="mu">ID Tiket</label><div class="row"><input id="nT" placeholder="mis. TR-5730"></div>
+    <label class="mu">Item Sparepart</label><div id="its"></div><button class="btn s" onclick="A.row()">+ Tambah Item</button>
+    <label class="mu" style="display:block;margin-top:12px">Catatan (opsional)</label><div class="row"><input id="nC" style="width:100%"></div>
+    <button class="btn" onclick="A.submit()">Kirim Request</button></div>`;
+  },
+  async prof(){
+    return `<div class="glass pad"><h3>${esc(S.u.nama)}</h3><p class="mu">${esc(S.u.username)} · ${S.u.role}</p></div>
+    ${`<div class="glass pad"><h3 style="margin-bottom:8px">Ubah Password</h3><div class="row"><input id="p0" type="password" placeholder="Password lama"><input id="p1" type="password" placeholder="Password baru (min. 6)"><button class="btn" onclick="A.pw()">Simpan</button></div></div>`}`;
+  },
+  async imp(){
+    return `<div class="glass pad"><h3>Import dari Sheet STO (Excel)</h3><p class="mu" style="margin:6px 0">Format file: .xlsx atau .xls. Di Google Sheets: File → Unduh → Microsoft Excel (.xlsx). Sheet bernama "STO" dipakai otomatis (jika tidak ada, sheet pertama). Baris dengan ID Tiket sama digabung menjadi satu request.</p><div class="row"><input type="file" id="fi" accept=".xlsx,.xls"><button class="btn" onclick="A.imp()">Import</button></div><p id="ip" class="mu"></p></div>
+    <div class="glass pad"><h3>Export Laporan</h3><p class="mu" style="margin:6px 0">Unduh semua request (per item) dalam format CSV.</p><button class="btn" onclick="A.exp()">Download CSV</button></div>`;
+  }
+};
+V.mine=V.req;
+function hres(q1,q2){
+  q1=q1.toLowerCase();q2=q2.toLowerCase();
+  if(!q1&&!q2)return '<p class="mu">Ketik nama/kode toko dan/atau sparepart, lalu klik Cari.</p>';
+  const rows=[];
+  S.all.forEach(r=>{if(q1&&!((r.site||'')+' '+(r.store||'')).toLowerCase().includes(q1))return;
+    (r.items||[]).forEach(i=>{if(q2&&!((i.artikel||'')+' '+(i.sparepart||'')).toLowerCase().includes(q2))return;rows.push([r,i])})});
+  if(!rows.length)return '<div class="glass pad mu" style="text-align:center">Tidak ada riwayat request yang cocok.</div>';
+  const n=new Set(rows.map(x=>x[0].id)).size,qty=rows.reduce((a,x)=>a+(+x[1].qty||0),0);
+  return `<div class="cards"><div class="glass pad"><span class="mu">Jumlah Request</span><b>${n}</b></div><div class="glass pad"><span class="mu">Total Qty</span><b>${qty}</b></div><div class="glass pad"><span class="mu">Order Terakhir</span><b style="font-size:18px">${fd(rows[0][0].tgl)||'-'}</b></div></div>
+  <div class="glass pad"><div class="tw"><table><tr><th>Tanggal</th><th>Request (ID Tiket - Store)</th><th>Sparepart</th><th>Qty</th><th>Status</th></tr>${rows.map(([r,i])=>`<tr class="k" onclick="A.open('${esc(r.id)}')"><td>${fd(r.tgl)}</td><td><b>${esc(lbl(r))}</b></td><td>${esc(i.sparepart)} <small class="mu">${esc(i.artikel)}</small></td><td>${esc(i.qty)}</td><td>${badge(r.status)}</td></tr>`).join('')}</table></div></div>`;
+}
+V.hist=async()=>{
+  const[s,p]=await Promise.all([DB.list('sites'),DB.list('spareparts')]);S.all=await myReqs();
+  const k="if(event.key==='Enter')A.hist()";
+  return `<div class="glass pad"><div class="bar"><input id="hs" list="dl_s" placeholder="Cari toko (kode / nama)" style="flex:1" onkeydown="${k}"><input id="hp" list="dl_p" placeholder="Cari sparepart (artikel / nama)" style="flex:1" onkeydown="${k}"><button class="btn" onclick="A.hist()">🔍 Cari</button><button class="btn s" onclick="A.hreset()">Reset</button></div>
+  <datalist id="dl_s">${s.map(x=>`<option value="${esc(x.store)}">`).join('')}</datalist><datalist id="dl_p">${p.map(x=>`<option value="${esc(x.nama)}">`).join('')}</datalist></div><div id="hr">${hres('','')}</div>`;
+};
+const ENT={
+  part:{c:'spareparts',idf:'artikel',f:[['artikel','Artikel'],['nama','Nama Sparepart'],['supplyingSite','Supplying Site']]},
+  site:{c:'sites',idf:'site',f:[['site','Kode Site'],['store','Nama Store'],['alamat','Alamat']]},
+  usr:{c:'users',idf:'username',f:[['username','Username'],['nama','Nama'],['role','Role','user,verifikator'],['storeIds','Kode Site (pisah koma)'],['aktif','Aktif','ya,tidak']]}};
+Object.keys(ENT).forEach(k=>V[k]=async()=>{
+  const e=ENT[k];S.crud=k;S.rows=await DB.list(e.c);
+  const val=(r,[f])=>f==='site'?r.id:f==='storeIds'?(r.storeIds||[]).join(', '):f==='aktif'?(r.aktif===false?'tidak':'ya'):f==='artikel'?r.id:esc(r[f]);
+  return `<div class="glass pad"><div class="bar"><button class="btn" onclick="A.form('')">+ Tambah</button></div>${!S.rows.length?'<p class="mu">Belum ada data</p>':`<div class="tw"><table><tr>${e.f.map(f=>`<th>${f[1]}</th>`).join('')}<th></th></tr>${S.rows.map(r=>`<tr>${e.f.map(f=>`<td>${esc(val(r,f))}</td>`).join('')}<td><button class="btn s" onclick="A.form('${esc(r.id)}')">Edit</button> <button class="btn d" onclick="A.rm('${esc(r.id)}')">Hapus</button></td></tr>`).join('')}</table></div>`}</div>`;
+});
+function detail(r){
+  if(!r)return empty();
+  const idx=STAT.indexOf(r.status),lg=r.logs||[];
+  const dt=s=>{const l=[...lg].reverse().find(x=>x.status===s&&x.chg);return l?l.at:''};
+  const end=r.status==='Done'?(dt('Done')||today()):today();
+  const st=STAT.map((s,i)=>`<div class="st ${i<idx||(i===idx&&s==='Done')?'done':i===idx?'cur':''}"><div class="dt">${fd(dt(s))||'&nbsp;'}</div><div class="dot">${i<idx||(i===idx&&s==='Done')?'✓':i===idx?'●':''}</div><b>${s}</b><small>${DESC[s]}</small></div>`).join('');
+  const fl=lg.filter(l=>l.catatan).map(l=>`<div class="fl ${l.tipe==='peringatan'?'w':''}">⚑ <b>${fd(l.at)}</b> ${esc(l.catatan)} <small class="mu">— ${esc(l.by)}</small></div>`).join('');
+  const kv=[['Tiket',r.idTiket],['Store',r.store],['Alamat',r.alamat],['Supplying Site',r.supplyingSite],['Picking',r.picking],['Verifikator',r.verifikator],['No. STO',r.noSTO],['No. OD',r.noOD],['No. GR',r.noGR],['Resi',r.resi]];
+  const ed=canEdit()?`<div class="glass pad"><h3 style="margin-bottom:8px">Update Status</h3><div class="row"><select id="e_status">${STAT.map(s=>`<option ${s===r.status?'selected':''}>${s}</option>`).join('')}</select><select id="e_tipe"><option value="info">Catatan: info</option><option value="peringatan">Catatan: peringatan</option></select><input id="e_cat" placeholder="Catatan (opsional)" style="flex:1"></div>
+  <div class="row"><input id="e_pick" placeholder="Picking" value="${esc(r.picking)}"><input id="e_sto" placeholder="No. STO" value="${esc(r.noSTO)}"><input id="e_od" placeholder="No. OD" value="${esc(r.noOD)}"><input id="e_gr" placeholder="No. GR" value="${esc(r.noGR)}"><input id="e_resi" placeholder="Resi" value="${esc(r.resi)}"></div>
+  <button class="btn" onclick="A.save('${esc(r.id)}')">Simpan</button> ${S.u.role==='admin'?`<button class="btn d" onclick="A.delReq('${esc(r.id)}')">Hapus Request</button>`:''}</div>`:'';
+  return `<div class="glass pad"><h3 style="margin-bottom:6px">Timeline ${esc(lbl(r))} ${badge(r.status)}</h3><div class="stp">${st}</div>${fl}<hr style="border:0;border-top:1px solid var(--bd);margin:14px 0"><p style="text-align:center"><b>⏱ ${r.status==='Done'?'Selesai dalam':'Berlalu'}: ${days(r.tgl,end)} hari</b></p></div>
+  <div class="glass pad"><div class="grid">${kv.map(([k,v])=>`<div><small>${k}</small>${esc(v)||'-'}</div>`).join('')}</div><div class="tw"><table><tr><th>Artikel</th><th>Sparepart</th><th>Qty</th></tr>${(r.items||[]).map(i=>`<tr><td>${esc(i.artikel)}</td><td>${esc(i.sparepart)}</td><td>${esc(i.qty)}</td></tr>`).join('')}</table></div></div>${ed}`;
+}
+
+// ===== Aksi =====
+const loadX=()=>window.XLSX?Promise.resolve():new Promise((ok,no)=>{const s=document.createElement('script');s.src='https://cdnjs.cloudflare.com/ajax/libs/xlsx/0.18.5/xlsx.full.min.js';s.onload=ok;s.onerror=()=>no(Error('Pustaka Excel gagal dimuat, periksa koneksi internet'));document.head.appendChild(s)});
+async function readXls(f){
+  await loadX();
+  const wb=XLSX.read(await f.arrayBuffer(),{type:'array',cellDates:true});
+  const nm=wb.SheetNames.find(x=>x.trim().toUpperCase()==='STO')||wb.SheetNames[0],p2=x=>String(x).padStart(2,'0');
+  return XLSX.utils.sheet_to_json(wb.Sheets[nm],{header:1,raw:true,defval:''}).map(r=>r.map(c=>{
+    if(c instanceof Date){const d=new Date(c.getTime()+432e5);return `${p2(d.getDate())}/${p2(d.getMonth()+1)}/${d.getFullYear()}`}
+    return String(c??'')}));
+}
+const iso=d=>{const m=(d||'').match(/(\d+)\/(\d+)\/(\d+)/);return m?`${m[3]}-${m[2].padStart(2,'0')}-${m[1].padStart(2,'0')}`:today()};
+const sid=s=>String(s).trim().replace(/[\/\s]+/g,'_');
+const A=window.A={
+  mode(m){S.mode=m;renderLogin()},
+  close(){const m=$('#md');if(m)m.remove()},
+  hist(){$('#hr').innerHTML=hres($('#hs').value.trim(),$('#hp').value.trim())},
+  hreset(){$('#hs').value='';$('#hp').value='';$('#hr').innerHTML=hres('','')},
+  async login(){
+    const i=$('#li').value.trim().toLowerCase(),p=$('#lp').value,e=$('#le'),b=$('#lb');e.textContent='';
+    if(!i||!p){e.textContent='Isi username dan password';return}
+    b.disabled=true;b.textContent='Memproses…';
+    try{S.u=await DB.login(i,await sha(p),S.mode);shell()}catch(x){e.textContent=x.message;b.disabled=false;b.textContent='Masuk'}
+  },
+  out(){DB.logout();S.u=null;renderLogin()},
+  f(){const q=$('#q').value.toLowerCase(),s=$('#fs').value;$('#tb').innerHTML=tbl(S.all.filter(r=>(!s||r.status===s)&&JSON.stringify([r.id,r.idTiket,r.store,r.items]).toLowerCase().includes(q)))},
+  pick(id){S.sel=id;$('#td').innerHTML=detail(S.all.find(r=>r.id===id))},
+  open(id){S.sel=id;go('tl')},
+  row(){const d=document.createElement('div');d.className='row';d.innerHTML=`<select class="ps" style="flex:1">${S.parts.map(p=>`<option value="${esc(p.id)}">${esc(p.id)} - ${esc(p.nama)}</option>`).join('')}</select><input class="pq" type="number" min="1" value="1" style="width:80px"><button class="btn s" onclick="this.parentNode.remove()">✕</button>`;$('#its').appendChild(d)},
+  async submit(){
+    const rows=[...document.querySelectorAll('#its .row')].map(r=>{const p=S.parts.find(x=>x.id===r.querySelector('.ps').value);return{artikel:p.id,sparepart:p.nama,qty:Math.max(1,+r.querySelector('.pq').value||1),sup:p.supplyingSite}});
+    if(!$('#nT').value.trim())return toast('ID Tiket wajib diisi');
+    if(!rows.length)return toast('Tambahkan minimal 1 item');
+    const site=await DB.get('sites',$('#nS').value),by=S.u.nama||S.u.username,c=$('#nC').value.trim(),id=await DB.nextSto();
+    await DB.set('requests',id,{idSto:id,idTiket:$('#nT').value.trim(),tgl:today(),site:site.id,store:site.store,alamat:site.alamat||'',supplyingSite:rows[0].sup||'',picking:'',status:'Draft',verifikator:'',createdBy:S.u.username,noSTO:'',noOD:'',noGR:'',resi:'',items:rows.map(({sup,...i})=>i),logs:[{status:'Draft',chg:true,catatan:c,tipe:'info',by,at:today()}],updatedAt:today()});
+    toast('Request '+lbl({idTiket:$('#nT').value.trim(),store:site.store})+' terkirim');S.sel=id;go('tl');
+  },
+  async save(id){
+    const r=S.all.find(x=>x.id===id),g=k=>$('#e_'+k).value.trim(),st=g('status'),c=g('cat'),by=S.u.nama||S.u.username,logs=[...(r.logs||[])];
+    if(st!==r.status)logs.push({status:st,chg:true,catatan:c,tipe:g('tipe'),by,at:today()});else if(c)logs.push({status:st,catatan:c,tipe:g('tipe'),by,at:today()});
+    const d={status:st,noSTO:g('sto'),noOD:g('od'),noGR:g('gr'),resi:g('resi'),picking:g('pick'),logs,updatedBy:by,updatedAt:today()};
+    if(S.u.role==='verifikator')d.verifikator=by;
+    await DB.set('requests',id,d);Object.assign(r,d);toast('Tersimpan');A.pick(id);
+  },
+  async delReq(id){const r=S.all.find(x=>x.id===id);if(!confirm('Hapus request '+(r?lbl(r):id)+'?'))return;await DB.del('requests',id);S.sel='';go('tl')},
+  form(id){
+    const e=ENT[S.crud],r=id?S.rows.find(x=>x.id===id):{},isU=S.crud==='usr';
+    const v=f=>f==='storeIds'?(r.storeIds||[]).join(','):f===e.idf?(r.id||''):f==='aktif'?(r.aktif===false?'tidak':'ya'):(r[f]??'');
+    const m=document.createElement('div');m.className='mod';m.id='md';
+    m.innerHTML=`<div class="box glass"><h3>${id?'Edit':'Tambah'} Data</h3>${e.f.map(([f,l,o])=>`<label>${l}</label>${o?`<select id="f_${f}">${o.split(',').map(x=>`<option ${x===v(f)?'selected':''}>${x}</option>`).join('')}</select>`:`<input id="f_${f}" value="${esc(v(f))}" ${f===e.idf&&id?'readonly':''}>`}`).join('')}
+    ${isU?`<label>Password ${id?'(kosongkan jika tidak diubah)':''}</label><input id="f_pw" type="password">`:''}
+    <div class="bar" style="margin-top:14px"><button class="btn" onclick="A.put('${esc(id)}')">Simpan</button><button class="btn s" onclick="A.close()">Batal</button></div></div>`;
+    $('#app').appendChild(m);
+  },
+  async put(id){
+    const e=ENT[S.crud],o={};e.f.forEach(([f])=>o[f]=$('#f_'+f).value.trim());
+    let key=sid(o[e.idf]);if(!key)return toast('Isi kolom ID terlebih dahulu');
+    if(S.crud==='usr'){key=key.toLowerCase();o.username=key;o.storeIds=o.storeIds.split(',').map(x=>x.trim()).filter(Boolean);o.aktif=o.aktif!=='tidak';const pw=$('#f_pw').value;
+      if(pw){if(pw.length<6)return toast('Password min. 6 karakter');o.passHash=await sha(pw)}else if(!id)return toast('Password wajib diisi')}
+    await DB.set(e.c,key,o);$('#md').remove();toast('Tersimpan');go(S.view);
+  },
+  async rm(id){if(!confirm('Hapus data '+id+'?'))return;await DB.del(ENT[S.crud].c,id);go(S.view)},
+  async pw(){
+    const o=$('#p0').value,n=$('#p1').value;if(n.length<6)return toast('Password baru min. 6 karakter');
+    await DB.changePw(await sha(o),await sha(n));toast('Password diubah');
+  },
+  async imp(){
+    const f=$('#fi').files[0],p=$('#ip');if(!f)return toast('Pilih file Excel (.xlsx / .xls)');
+    p.textContent='Membaca file…';let R;
+    try{R=await readXls(f)}catch(e){return p.textContent='Gagal membaca file: '+e.message}
+    if(!R.length||!R[0].some(x=>x.trim()==='ID Sto'))return p.textContent='Header tidak sesuai: kolom "ID Sto" tidak ditemukan. Gunakan sheet STO.';
+    const h=R[0].map(x=>x.trim()),ix=n=>h.indexOf(n),g=(r,n)=>(r[ix(n)]||'').trim();
+    const rows=R.slice(1).filter(r=>g(r,'ID Sto')),grp={},sites={},parts={};let max=0;
+    rows.forEach(r=>{const k=g(r,'ID Tiket')||g(r,'ID Sto');(grp[k]=grp[k]||[]).push(r);
+      if(g(r,'Site'))sites[sid(g(r,'Site'))]={store:g(r,'Store'),alamat:g(r,'Alamat')};
+      if(g(r,'Artikel'))parts[sid(g(r,'Artikel'))]={artikel:g(r,'Artikel'),nama:g(r,'Sparepart'),supplyingSite:g(r,'Supplying Site')};
+      max=Math.max(max,+(g(r,'ID Sto').match(/\d+/)||[0])[0])});
+    const reqs=Object.values(grp).map(rs=>{const r=rs[0],id=sid(g(r,'ID Sto')),tgl=iso(g(r,'Input Date')),stt=STAT.find(x=>x.toLowerCase()===g(r,'Status').toLowerCase())||(/done/i.test(g(r,'Status'))?'Done':'Diproses');
+      return[id,{idSto:id,idTiket:g(r,'ID Tiket'),tgl,site:g(r,'Site'),store:g(r,'Store'),alamat:g(r,'Alamat'),supplyingSite:g(r,'Supplying Site'),picking:g(r,'Picking'),status:stt,verifikator:g(r,'Nama Verifikator'),createdBy:'import',noSTO:g(r,'STO'),noOD:g(r,'OD'),noGR:g(r,'GR'),resi:g(r,'Resi'),
+        items:rs.map(x=>({idSto:g(x,'ID Sto'),artikel:g(x,'Artikel'),sparepart:g(x,'Sparepart'),qty:+g(x,'Quantity')||1})),logs:[{status:stt,chg:true,by:'Import',at:tgl}],updatedAt:today()}]});
+    const cur=(await DB.list('counters')).find(c=>c.id==='sto');
+    const steps=[['sites',Object.entries(sites)],['spareparts',Object.entries(parts)],['requests',reqs]];
+    const total=steps.reduce((a,x)=>a+x[1].length,0);let done=0;
+    for(const[c,arr]of steps)for(let i=0;i<arr.length;i+=100){await DB.bulk(c,arr.slice(i,i+100));done+=Math.min(100,arr.length-i);p.textContent=`Memproses ${done} / ${total}…`}
+    if(max>(cur?cur.n:0))await DB.set('counters','sto',{n:max});
+    p.textContent=`Selesai: ${Object.keys(grp).length} request, ${Object.keys(sites).length} site, ${Object.keys(parts).length} sparepart.`;
+  },
+  async exp(){
+    const l=await DB.list('requests'),q=x=>'"'+String(x??'').replace(/"/g,'""')+'"';
+    const o=[['ID Sto','Tanggal','ID Tiket','Site','Store','Sparepart','Artikel','Quantity','Status','STO','OD','GR','Resi','Supplying Site','Alamat'].join(',')];
+    l.forEach(r=>(r.items||[]).forEach(i=>o.push([r.id,r.tgl,r.idTiket,r.site,r.store,i.sparepart,i.artikel,i.qty,r.status,r.noSTO,r.noOD,r.noGR,r.resi,r.supplyingSite,r.alamat].map(q).join(','))));
+    const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([o.join('\n')],{type:'text/csv'}));a.download='request_order_'+today()+'.csv';a.click();
+  }
+};
+
+// ===== PWA: Service Worker dibuat dari Blob =====
+try{
+  const sw="self.addEventListener('install',e=>self.skipWaiting());self.addEventListener('activate',e=>e.waitUntil(self.clients.claim()));self.addEventListener('fetch',()=>{});";
+  navigator.serviceWorker&&navigator.serviceWorker.register(URL.createObjectURL(new Blob([sw],{type:'text/javascript'}))).catch(()=>{});
+}catch(e){}
+
+window.addEventListener('unhandledrejection',e=>{toast((e.reason&&e.reason.message)||'Terjadi kesalahan')});
+
+// ===== Mulai =====
+(async()=>{
+  try{await DB.init();renderLogin()}
+  catch(e){$('#app').innerHTML=`<div class="lg"><div class="glass err">Gagal memulai aplikasi: ${esc(e.message)}</div></div>`}
+})();
+</script>
